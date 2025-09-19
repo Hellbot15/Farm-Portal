@@ -1,0 +1,88 @@
+/* Form specific styles */
+.form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-inline {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  gap: 10px;
+  align-items: center;
+  margin: 10px 0 20px;
+}
+
+.form-inline input {
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-inline input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.2);
+}
+
+.form-inline button {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  height: 40px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.form-inline button:hover {
+  background: #1a252f;
+}
+
+form input, form textarea, form button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(44, 62, 80, 0.2);
+}
+
+/* Form with 6 columns */
+.form-inline-6 {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(120px, 1fr));
+  gap: 10px;
+  align-items: stretch;
+  margin: 10px 0 20px;
+}
+
+/* Mobile responsive forms */
+@media (max-width: 768px) {
+  .form-container {
+    max-width: 100%;
+    margin: 20px 10px;
+  }
+  
+  .form-inline, .form-inline-6 {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
